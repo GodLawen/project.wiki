@@ -1,4 +1,3 @@
-```markdown
 # Evaluation
 
 ## Критерии и веса
