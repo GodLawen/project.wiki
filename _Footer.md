@@ -14,6 +14,8 @@
 - [Evaluation](Evaluation) — оценки экспертов и выбор идеи
 - [Concept](Concept) — концепция, устав, классификация, экономика
 - [Stakeholders](Stakeholders) — реестр и матрица «интерес/влияние»
+- [Team](https://github.com/GodLawen/project/wiki/Team) — команда, RACI-матрица, должностные инструкции
+- [Development](https://github.com/GodLawen/project/wiki/Development) — процесс разработки, Scrum, Kanban
 
 ## Участники
 | Роль | Имя |
