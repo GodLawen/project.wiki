@@ -16,6 +16,10 @@
 - [Stakeholders](Stakeholders) — реестр и матрица «интерес/влияние»
 - [Team](https://github.com/GodLawen/project/wiki/Team) — команда, RACI-матрица, должностные инструкции
 - [Development](https://github.com/GodLawen/project/wiki/Development) — процесс разработки, Scrum, Kanban
+- [Requirements](https://github.com/GodLawen/project/wiki/Requirements) — функциональные требования и 12 сценариев
+- [Non-functional-requirements](https://github.com/GodLawen/project/wiki/Non-functional-requirements) — нефункциональные требования
+- [Architecture](https://github.com/GodLawen/project/wiki/Architecture) — HLD-диаграмма и компоненты
+- [WBS](https://github.com/GodLawen/project/wiki/WBS) — структурная декомпозиция и бэклог
 
 ## Участники
 | Роль | Имя |
