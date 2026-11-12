@@ -20,6 +20,7 @@
 - [Non-functional-requirements](https://github.com/GodLawen/project/wiki/Non-functional-requirements) — нефункциональные требования
 - [Architecture](https://github.com/GodLawen/project/wiki/Architecture) — HLD-диаграмма и компоненты
 - [WBS](https://github.com/GodLawen/project/wiki/WBS) — структурная декомпозиция и бэклог
+- [Estimation](https://github.com/GodLawen/project/wiki/Estimation) — оценки, PERT, критический путь
 
 ## Участники
 | Роль | Имя |
