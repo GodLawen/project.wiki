@@ -25,4 +25,6 @@ Google Sheets — публичная ссылка ожидается.
 
 В учебном сценарии PV = 82 160 ₽, EV = 64 560 ₽, AC = 70 000 ₽. SV = −17 600 ₽, CV = −5 440 ₽, SPI = 0,79, CPI = 0,92. Проект отстаёт, а выполненные работы обошлись дороже их плановой стоимости.
 
-[GitHub Project](https://github.com/users/GodLawen/projects/1) · [Insights](https://github.com/users/GodLawen/projects/1/insights)
+[GitHub Project](https://github.com/users/GodLawen/projects/1) · [График Estimate по Phase](https://github.com/users/GodLawen/projects/1/insights/1)
+
+Часы по четырём этапам на графике Insights совпадают с листом «Этапы». Разница по сумме — 0 ч.
