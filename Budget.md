@@ -1,6 +1,6 @@
 ## Бюджет GodLawen Bot
 
-Google Sheets — публичная ссылка ожидается.
+[Бюджет в Google Sheets](https://docs.google.com/spreadsheets/d/1WGXWxTKq3QIzOX1kJSYd9X-BwNmQ8zNp/edit?gid=606297348#gid=606297348) — доступ на чтение.
 
 | Лист | Содержание |
 |---|---|
