@@ -44,7 +44,7 @@
 
 ## Ссылки
 
-- GitHub Project: <адрес проекта>
+- GitHub Project: [GodLawen Board](https://github.com/users/GodLawen/projects/1)
 - Road Map: вид «Roadmap» в проекте выше
 - Майлстоуны: https://github.com/GodLawen/project/milestones
-- Критические задачи: <номера #… задач цепочки>
+- Критические задачи: [#4](https://github.com/GodLawen/project/issues/4), [#5](https://github.com/GodLawen/project/issues/5), [#7](https://github.com/GodLawen/project/issues/7), [#10](https://github.com/GodLawen/project/issues/10), [#11](https://github.com/GodLawen/project/issues/11), [#12](https://github.com/GodLawen/project/issues/12), [#13](https://github.com/GodLawen/project/issues/13), [#14](https://github.com/GodLawen/project/issues/14), [#15](https://github.com/GodLawen/project/issues/15)
